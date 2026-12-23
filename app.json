@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "猫咪钱包",
+    "slug": "hajimi-collection",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/wallet-icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "拍摄遇见的猫咪，在本机抠图制作纪念票。",
+          "photosPermission": "选择照片或透明抠图制作猫卡，也可选择实况照片，将相遇时的场景保存在卡背。",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "buildNumber": "1",
+      "infoPlist": {
+        "CFBundleLocalizations": ["zh-Hans"],
+        "CFBundleDevelopmentRegion": "zh-Hans"
+      }
+    },
+    "android": {
+      "versionCode": 1,
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
